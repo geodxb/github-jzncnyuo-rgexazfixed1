@@ -1,0 +1,10 @@
+name = "trading-affiliate-dashboard"
+main = "index.js"
+compatibility_date = "2023-12-01"
+
+[site]
+bucket = "../dist"
+entry-point = "."
+
+[build]
+command = "cd .. && npm run build"
